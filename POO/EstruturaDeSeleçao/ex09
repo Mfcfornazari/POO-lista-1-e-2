@@ -1,0 +1,27 @@
+import java.util.Scanner;
+
+public class Ex9 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Digite sua altura (em metros): ");
+        double altura = sc.nextDouble();
+        System.out.print("Digite seu sexo (M/F): ");
+        char sexo = sc.next().toUpperCase().charAt(0);
+
+        double pesoIdeal = 0;
+        if (sexo == 'M') {
+            pesoIdeal = (72.7 * altura) - 58;
+        } else if (sexo == 'F') {
+            pesoIdeal = (62.1 * altura) - 44.7;
+        } else {
+            System.out.println("Sexo inválido");
+            sc.close();
+            return;
+        }
+
+        System.out.println("Altura: " + altura + " m");
+        System.out.println("Sexo: " + sexo);
+        System.out.println("Peso Ideal: " + pesoIdeal + " kg");
+        sc.close();
+    }
+}

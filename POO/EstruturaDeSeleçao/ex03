@@ -1,0 +1,18 @@
+import java.util.Scanner;
+
+public class Ex3 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Digite F para Feminino ou M para Masculino: ");
+        char letra = sc.next().toUpperCase().charAt(0);
+
+        if (letra == 'F') {
+            System.out.println("F - Feminino");
+        } else if (letra == 'M') {
+            System.out.println("M - Masculino");
+        } else {
+            System.out.println("Letra inválida");
+        }
+        sc.close();
+    }
+}

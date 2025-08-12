@@ -1,0 +1,22 @@
+import java.util.Scanner;
+
+public class Ex22 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Digite um número menor que 1000: ");
+        int numero = sc.nextInt();
+
+        if (numero >= 1000 || numero < 0) {
+            System.out.println("Número inválido!");
+        } else {
+            int centenas = numero / 100;
+            int dezenas = (numero % 100) / 10;
+            int unidades = numero % 10;
+
+            System.out.println(centenas + " centenas, " + dezenas + " dezenas e " + unidades + " unidades.");
+        }
+
+        sc.close();
+    }
+}

@@ -1,0 +1,33 @@
+import java.util.Scanner;
+
+public class Ex30 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Digite o tipo de combustível (A - Álcool, G - Gasolina): ");
+        char tipo = sc.next().toUpperCase().charAt(0);
+        System.out.print("Digite a quantidade de litros: ");
+        double litros = sc.nextDouble();
+
+        double precoLitro = 0, desconto = 0;
+
+        if (tipo == 'A') {
+            precoLitro = 2.50;
+            desconto = (litros <= 20) ? 0.03 : 0.05;
+        } else if (tipo == 'G') {
+            precoLitro = 2.50;
+            desconto = (litros <= 20) ? 0.04 : 0.06;
+        } else {
+            System.out.println("Tipo inválido!");
+            sc.close();
+            return;
+        }
+
+        double precoTotal = litros * precoLitro;
+        double valorComDesconto = precoTotal - (precoTotal * desconto);
+
+        System.out.printf("Valor a pagar: R$ %.2f%n", valorComDesconto);
+
+        sc.close();
+    }
+}

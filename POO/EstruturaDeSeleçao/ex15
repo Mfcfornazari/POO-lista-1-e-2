@@ -1,0 +1,30 @@
+import java.util.Scanner;
+
+public class Ex15 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Digite o preço do produto: ");
+        double preco = sc.nextDouble();
+        System.out.print("Digite o código de origem (1 a 8): ");
+        int codigo = sc.nextInt();
+
+        String origem;
+        switch (codigo) {
+            case 1: origem = "Sul"; break;
+            case 2: origem = "Norte"; break;
+            case 3: origem = "Leste"; break;
+            case 4: origem = "Oeste"; break;
+            case 5: origem = "Nordeste"; break;
+            case 6: origem = "Nordeste"; break;
+            case 7: origem = "Centro-oeste"; break;
+            case 8: origem = "Centro-oeste"; break;
+            default: origem = "Importado"; break;
+        }
+
+        System.out.println("Preço: R$ " + preco);
+        System.out.println("Procedência: " + origem);
+
+        sc.close();
+    }
+}

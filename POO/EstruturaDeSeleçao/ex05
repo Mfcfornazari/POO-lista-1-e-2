@@ -1,0 +1,16 @@
+import java.util.Scanner;
+
+public class Ex5 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Digite um dígito: ");
+        String entrada = sc.next();
+
+        if (entrada.matches("\\d") && entrada.length() == 1) {
+            System.out.println("Dígito válido");
+        } else {
+            System.out.println("Dígito inválido");
+        }
+        sc.close();
+    }
+}

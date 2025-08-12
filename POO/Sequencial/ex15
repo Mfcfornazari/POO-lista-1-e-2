@@ -1,0 +1,18 @@
+import java.util.Scanner;
+
+public class Exercicio15 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Digite o tamanho da área a ser pintada (em metros quadrados): ");
+        double area = sc.nextDouble();
+
+        double litrosNecessarios = area / 3.0;
+        double latasNecessarias = Math.ceil(litrosNecessarios / 18);
+        double precoTotal = latasNecessarias * 80;
+
+        System.out.println("Litros necessários: " + litrosNecessarios);
+        System.out.println("Latas necessárias: " + (int)latasNecessarias);
+        System.out.println("Preço total: R$ " + precoTotal);
+        sc.close();
+    }
+}

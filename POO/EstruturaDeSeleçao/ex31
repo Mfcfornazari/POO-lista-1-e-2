@@ -1,0 +1,28 @@
+import java.util.Scanner;
+
+public class Ex31 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Digite a quantidade (Kg) de morangos: ");
+        double kgMorango = sc.nextDouble();
+        System.out.print("Digite a quantidade (Kg) de maçãs: ");
+        double kgMaca = sc.nextDouble();
+
+        double precoMorango = (kgMorango <= 5) ? 2.50 : 2.20;
+        double precoMaca = (kgMaca <= 5) ? 1.80 : 1.50;
+
+        double totalMorango = kgMorango * precoMorango;
+        double totalMaca = kgMaca * precoMaca;
+        double totalKg = kgMorango + kgMaca;
+        double valorTotal = totalMorango + totalMaca;
+
+        if (totalKg > 8 || valorTotal > 25.00) {
+            valorTotal -= valorTotal * 0.10; // desconto de 10%
+        }
+
+        System.out.printf("Valor a pagar: R$ %.2f%n", valorTotal);
+
+        sc.close();
+    }
+}
